@@ -20,6 +20,60 @@ Currently expanding my expertise in Cloud Database Engineering, Infrastructure a
   <img src="https://www.gitskins.com/api/section/hero?username=sairamagirish&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F306796272%3Fu%3D8dc169373d48b8242f1c773ca25c37ef37cf486f%26v%3D4" alt="sairamagirish hero visual" />
 </p>
 
+<h3 align="left">🛠️ Languages and Tools:</h3>
+
+<p align="left">
+
+
+<!-- Microsoft SQL Server -->
+<a href="https://www.microsoft.com/en-us/sql-server" target="_blank">
+<img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="SQL Server" width="45" height="45"/>
+</a>
+
+
+<!-- Microsoft Azure -->
+<a href="https://azure.microsoft.com/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="45" height="45"/>
+</a>
+
+
+<!-- AWS -->
+<a href="https://aws.amazon.com/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="45" height="45"/>
+</a>
+
+
+<!-- PowerShell -->
+<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
+<img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="45" height="45"/>
+</a>
+
+
+<!-- Ansible AWX -->
+<a href="https://github.com/ansible/awx" target="_blank">
+<img src="https://cdn.simpleicons.org/ansible/EE0000" alt="Ansible AWX" width="45" height="45"/>
+</a>
+
+
+<!-- Terraform -->
+<a href="https://www.terraform.io/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" width="45" height="45"/>
+</a>
+
+
+<!-- Git -->
+<a href="https://git-scm.com/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/>
+</a>
+
+
+<!-- GitHub -->
+<a href="https://github.com/" target="_blank">
+<img src="https://cdn.simpleicons.org/github/808080" alt="GitHub" width="45" height="45"/>
+</a>
+
+</p>
+
 ## 🚀 Database Engineering & Automation Projects :
 
 <a href="https://github.com/sairamagirish/SQL-server-adhoc-backup-management-script-using-T-SQL"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sairamagirish&i=0&r=SQL-server-adhoc-backup-management-script-using-T-SQL&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sairamagirish&i=0&r=SQL-server-adhoc-backup-management-script-using-T-SQL&mode=dark&v=2026-11-11" width="49%" alt="SQL-server-adhoc-backup-management-script-using-T-SQL: T-SQL automation solution for SQL Server database ADhoc backups. Features dynamic folder creation, instance-based backup organization, backup compression, and automated backup generation for all online databases." /></picture></a> <a href="https://github.com/sairamagirish/SQL-Server-Patch-Distribution-Automation-using-powershell"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sairamagirish&i=1&r=SQL-Server-Patch-Distribution-Automation-using-powershell&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sairamagirish&i=1&r=SQL-Server-Patch-Distribution-Automation-using-powershell&mode=dark&v=2026-11-11" width="49%" alt="SQL-Server-Patch-Distribution-Automation-using-powershell: PowerShell-based automation to distribute SQL Server patch files across multiple Windows servers with connectivity checks, disk-space validation, automated directory creation, file verification, error handling, and professional HTML reporting." /></picture></a>
