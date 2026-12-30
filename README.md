@@ -6,16 +6,19 @@
 
 # Hi, I'm Sai Rama Girish 👋
 
-### Database Engineer | PowerShell | Ansible AWX | Terraform | Azure & AWS |
+### Database Engineer | PowerShell | Ansible AWX | Terraform | Azure & AWS | Github
 
 I specialize in building reliable database infrastructure and developing automation solutions using PowerShell, Ansible AWX, dbatools, and T-SQL.
 Currently expanding my expertise in Cloud Database Engineering, Infrastructure as Code (Terraform), and Database Platform Automation.
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=sairamagirish&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-about?username=sairamagirish&mode=dark&v=2026-11-11" width="100%" alt="About KUPPILI SAI RAMA GIRISH: Database Engineer" />
-</picture>
+</picture> -->
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=sairamagirish&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F306796272%3Fu%3D8dc169373d48b8242f1c773ca25c37ef37cf486f%26v%3D4" alt="sairamagirish hero visual" />
+</p>
 
 ## 🚀 Database Engineering & Automation Projects :
 
